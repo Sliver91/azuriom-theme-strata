@@ -6,6 +6,8 @@
 
 ![Strata](docs/cover.jpg)
 
+![Strata, animated preview](docs/animation.webp)
+
 [Français plus bas](#français)
 
 Strata turns your website into a cross-section of the ground. Visitors start under an open sky, then scroll down through dirt, stone, a dark cave and lava, until they reach the bedrock footer.
@@ -50,6 +52,10 @@ Strata turns your website into a cross-section of the ground. Visitors start und
 | ![Settings with live preview](docs/settings.jpg) **Settings with live preview** | ![On phones](docs/phone.jpg) **On phones** |
 | ![Six palettes](docs/palettes.jpg) **Six palettes** |   |
 
+## Rights
+
+**Copyright © 2026 Sliver91 - Limeris. All rights reserved.** See [LICENSE](LICENSE).
+
 ---
 
 # Français
@@ -87,6 +93,10 @@ Strata transforme votre site en coupe du sol. Les visiteurs arrivent sous un cie
 - Anglais et français, tout se modifie depuis l'administration, sans coder
 - Seuls l'accueil, la mise en page et les éléments sont remplacés ; toutes les autres pages sont habillées en CSS
 - Les polices, les images et les scripts sont inclus dans le thème
+
+## Droits
+
+**Copyright © 2026 Sliver91 - Limeris. Tous droits réservés.** Voir [LICENSE](LICENSE).
 
 ---
 
